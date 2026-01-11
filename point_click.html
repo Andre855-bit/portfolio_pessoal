@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <title>Point Click | Portfólio</title>
+  <link rel="stylesheet" href="css/point_click.css">
+</head>
+<body>
+
+  <header>
+    <h1>🖱️ Point Click</h1>
+    <p>Chegue há 100.000 Pontos o mais rápido possível!!!</p>
+    <p>⏱️ Tempo: <span id="timer">00:00</span></p>
+  </header>
+
+  <main>
+    <section class="game clickBtn">
+      <h2>Pontos: <span id="points">0</span></h2>
+
+      <p>Pontos por clique: <span id="ppc">1</span></p>
+
+    <!-- <a href="#" id="clickBtn"> </a>-->
+        <img src="imagens/pipa_icon.png" alt="Uma imagem de uma pipa." id="imagem">
+    </section>
+
+    <section class="shop">
+    
+
+      <div class="item">
+        <button onclick="buyUpgrade(1, 23)">+1 comprar (23 pts)</button>
+      </div>
+
+      <div class="item">
+        <button onclick="buyUpgrade(13, 200)">+13 Comprar (200 pts)</button>
+      </div>
+
+      <div class="item">
+        <button onclick="buyUpgrade(170, 1500)">+170 Comprar (1500 pts)</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>Desenvolvido por André Axe • Projeto para Portfólio</p>
+  </footer>
+
+  <script src="js/point_click.js"></script>
+</body>
+</html>
