@@ -10,6 +10,7 @@ header {
     color: #fff;
     padding: 40px;
     text-align: center;
+
 }
 
 section {
@@ -64,8 +65,4 @@ a {
     padding-left: 25px;
     padding-right: 25px;
     color: lightskyblue;
-}
-
-header {
-    text-align: right;
 }
